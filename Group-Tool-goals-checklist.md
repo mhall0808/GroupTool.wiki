@@ -7,4 +7,5 @@
  * Code cleanup and better comments
  * Create a downloadable that can be used for Windows and Mac
  * Create user options for each Discussion Board
+
 <hr>
